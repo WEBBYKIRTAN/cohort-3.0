@@ -1,0 +1,99 @@
+@font-face {
+    font-family: horror;
+    src: url(./Bonechiller\ Free.ttf);
+}
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+html,body{
+    height:100%;
+    width:100%;
+    
+}
+/* p{
+    color:red;
+    background-color: lightblue;
+    font-size: 40px;
+    font-family:Arial, Helvetica, sans-serif;
+    font-weight:900;
+    text-align: center;
+    font-style: italic;
+    text-transform: capitalize;
+}
+h1{
+    background-color: royalblue;
+    font-size: 50px;
+    font-family: horror;
+    font-weight: 900;
+    font-style: italic;
+    text-align: center;
+    text-transform: uppercase;
+} */
+
+/* div{
+     height: 100%;
+    width: 100%;
+    background:linear-gradient(red,blue);
+    background: radial-gradient(blue,red);
+    background-image: url(https://images.unsplash.com/photo-1772289495966-ddbd08521476?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwzfHx8ZW58MHx8fHx8);
+    background-size: cover;
+    background-position: 50% 50%;
+} */
+/* h1{
+    font-size: 50px;
+    font-family: horror;
+    text-transform: capitalize;
+    text-align: left;
+} */
+
+#hero{
+    color: red;
+}
+.sher{
+    background-color: black;
+    color: blueviolet;
+}
+
+#box{
+    width:200px;
+    height:200px;
+    background-color: crimson;
+    /*border:2px dashed blue;
+
+     margin: 50px 50px;
+    padding: 30px;*/
+    position: absolute;
+    left:50%;
+    top:50%;
+    transform: translate(-50%,-50%);
+} 
+#box2{
+     width:200px;
+    height:200px;
+    background-color:red;
+}
+
+/* #inner{
+    height: 100px;
+    width:100px;
+    background-color: beige;
+    
+} */
+/* #inner{
+    width:100px;
+    height:100px;
+    background-color: beige;
+} */
+
+/* button{
+    width:60px;
+    height:60px;
+    background-color: whitesmoke;
+    margin: 10px;
+    padding:10px 20px;
+    border: 2px solid black;
+} */

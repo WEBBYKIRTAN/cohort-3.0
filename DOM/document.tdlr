@@ -1,0 +1,93 @@
+DOM=document object model
+
+document jo h convert karta h html->object which can 
+be read by javascript
+
+console.log->browser
+DOM->browser->browser
+bom->browser
+web api ->browser
+javascript->v8 engine
+
+browser contains->
+1.DOM-> document object model '
+document,events,dom APIs
+2.BOM-> browser object model
+console.log,history,navigator,window,location
+3.webAPI's
+fetch,settimeout,web socket,local storage
+4.javascript
+variable,array,object,promises,function,classes
+
+
+
+DOM-> behind the scenes(HTML TO BROWSER PIPELINES)
+flow-1
+1.Browser (which is equivalent to server)
+convert html document into html string
+2.parsing
+html parser and convert into 3. i.e is TREE(DOM tree)
+
+flow-2
+STYLING
+1.css(string) and parse and convert into CSSOM (CSS object model)
+
+flow-3
+DOM tree+ CSSOM =render tree
+
+
+DOM tree
+
+DOM is used for manipulating your html and gives them interactivity.
+
+
+MANIPULATIONS
+1.selection of your element/tag
+getelementbyId
+getslementsbyClassName
+           bytagname
+           queryselector
+           queryselectorAll 
+diff between innertext ,innerhtml,textcontent->
+textcontent-> only changes or update text
+innerhtml-> ex;'hey <i>i am italic</i>' it changes into italic
+innertext-> ex;'hey <i>i am italic</i>' it cannot changes into italic
+
+
+nodelist vs HTML collection
+nodelist-> point to the tree all are node
+
+HTML collection-> only point to the html elements
+
+nodelist-> ye sabhi cheezo ko node me count karta hai 
+sabhi cheeze jaise-> blank spaces,white spaces,line break (all are
+considered to text node)
+
+HTMLcollection-> points only elements of HTML 
+
+// changing
+1:text
+2:style
+
+// classes
+1: classlist.add()-> add class to particular element
+2: classlist.remove()-> delete
+3: classlist.contain()-> true/false
+4: classlist.toggle()-> isExist-remove || !isExist-add
+5: classlist.replace()-> class,Newclass
+
+day 3:
+attributes and properties
+-setAttribute,getAttribute,removeAttribute,hasAttribute
+with data-* name
+1. HTML only validate the dafault attributes
+2.custom attributes-> data-"attribute name"
+data-user-id="";
+
+attributes vs properties
+attributes-> predefined keywords in HTML ex;
+id,class,src,alt,type,placeholder -> all attributes and static in nature
+
+properties->  id="header";
+
+creating inserting and removing elenment from dom 
