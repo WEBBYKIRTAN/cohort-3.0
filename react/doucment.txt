@@ -1,0 +1,5 @@
+React: Real DOM vs Virtual DOM
+Real DOM-> Render Tree  , main visuals
+Virtual DOM-> lightweight copy of your RDOM
+
+CDN-> content delievery Network

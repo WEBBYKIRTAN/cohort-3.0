@@ -91,3 +91,18 @@ id,class,src,alt,type,placeholder -> all attributes and static in nature
 properties->  id="header";
 
 creating inserting and removing elenment from dom 
+
+day 4----------
+multiple types of events:
+1.MouseEvent-> dblclick,mouseover,mouseleave__
+2.PointerEvent-> click
+3.KeyboardEvents-> keypress,keydown,keyup
+4.inputEvents-> input
+5.SubmitEvents-> submit(forms)
+
+Event propogation=(Event traversal) i.e how event flows
+window-> doctype->html->body->main->div->button= event capturing
+button->div->main->body->html->doctype->window=event bubbling
+
+
+

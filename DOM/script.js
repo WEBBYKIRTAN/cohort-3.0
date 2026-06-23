@@ -150,19 +150,19 @@
 
 // - `prepend()` / `before()` / `after()` / `replaceWith()`-----
 
-const main=document.querySelector("main");
+// const main=document.querySelector("main");
 
-const box1=document.createElement('div');
-const box2=document.createElement('div');
-const box3=document.createElement('div');
+// const box1=document.createElement('div');
+// const box2=document.createElement('div');
+// const box3=document.createElement('div');
 
-box2.style.backgroundColor="yellow";
-box3.style.backgroundColor="blue";
-box1.classList.add("box");
-box2.classList.add("box");
-box3.classList.add("box");
+// box2.style.backgroundColor="yellow";
+// box3.style.backgroundColor="blue";
+// box1.classList.add("box");
+// box2.classList.add("box");
+// box3.classList.add("box");
 
-main.append(box1,box2);
+// main.append(box1,box2);
 // main.prepend(box3); sabse pehle add krdo
 
 // box1.before(box2);
@@ -171,6 +171,149 @@ main.append(box1,box2);
 
 // box2.replaceWith(box3);
 
+// day 4------------
+// console.log("hello");
+
+
+// events propogation
+// const btn=document.querySelector('button');
+// const div=document.querySelector("div");
+// const main=document.querySelector("main");
+// const body=document.body;
+// event bubbling occurs after capturing
+// but capturing become false and never show
+
+// btn.addEventListener("click",(events)=>{
+// console.log("button triggered");
+// });
+// main.addEventListener("click",(events)=>{
+// console.log("main triggered");
+// });
+// body.addEventListener("click",(events)=>{
+// console.log("body triggered");
+// });
+// div.addEventListener("click",(events)=>{
+// console.log(" div triggered");
+// });
+
+
+// event capturing
+
+// btn.addEventListener("click",(events)=>{
+// console.log("button triggered");
+// },{capture:true});
+// main.addEventListener("click",(events)=>{
+// console.log("main triggered");
+// },{capture:true});
+// body.addEventListener("click",(events)=>{
+// console.log("body triggered");
+// },{capture:true});
+// div.addEventListener("click",(events)=>{
+// console.log(" div triggered");
+// },{capture:true});
+
+
+const form=document.querySelector("form");
+const inp1=document.querySelector("#name");
+const inp2=document.querySelector("#email");
+const users = document.querySelector(".users");
+const url=document.querySelector("#url");
+
+let usersData=[
+{
+      "name": "John Doe",
+      "email": "john.doe@example.com",
+      "imageUrl": "https://randomuser.me/api/portraits/men/1.jpg",
+      "dob": "1995-03-15"
+    },
+    {
+      "name": "Emma Wilson",
+      "email": "emma.wilson@example.com",
+      "imageUrl": "https://randomuser.me/api/portraits/women/2.jpg",
+      "dob": "1998-07-22"
+    },
+    {
+      "name": "Michael Brown",
+      "email": "michael.brown@example.com",
+      "imageUrl": "https://randomuser.me/api/portraits/men/3.jpg",
+      "dob": "1992-11-08"
+    },
+    {
+      "name": "Sophia Taylor",
+      "email": "sophia.taylor@example.com",
+      "imageUrl": "https://randomuser.me/api/portraits/women/4.jpg",
+      "dob": "2000-01-30"
+    },
+    {
+      "name": "David Johnson",
+      "email": "david.johnson@example.com",
+      "imageUrl": "https://randomuser.me/api/portraits/men/5.jpg",
+      "dob": "1994-05-18"
+    },
+    {
+      "name": "Olivia Martinez",
+      "email": "olivia.martinez@example.com",
+      "imageUrl": "https://randomuser.me/api/portraits/women/6.jpg",
+      "dob": "1997-09-12"
+    },
+    {
+      "name": "James Anderson",
+      "email": "james.anderson@example.com",
+      "imageUrl": "https://randomuser.me/api/portraits/men/7.jpg",
+      "dob": "1991-12-03"
+    },
+    {
+      "name": "Ava Thomas",
+      "email": "ava.thomas@example.com",
+      "imageUrl": "https://randomuser.me/api/portraits/women/8.jpg",
+      "dob": "1999-04-27"
+    },
+    {
+      "name": "William Garcia",
+      "email": "william.garcia@example.com",
+      "imageUrl": "https://randomuser.me/api/portraits/men/9.jpg",
+      "dob": "1993-08-14"
+    },
+    {
+      "name": "Mia Clark",
+      "email": "mia.clark@example.com",
+      "imageUrl": "https://randomuser.me/api/portraits/women/10.jpg",
+      "dob": "2001-06-09"
+    }
+];
+
+const ui=()=>{
+users.innerHTML="";
+usersData.forEach((elems)=>{
+ users.innerHTML +=`<div class="user_card">
+          <div class="img_box">
+            <img src="${elems.imageUrl}">
+            </div>
+            <div class="text">
+                <h3>Name-${elems.name}</h3>
+                <p>Email-${elems.email}</p>
+            </div>
+        </div>`;
+});
+};
+
+form.addEventListener("submit",(events)=>{
+events.preventDefault();
+// console.log(events);
+// console.log("form event");
+let name=inp1.value ;
+let email=inp2.value ;
+let imageUrl=url.value;
+// console.log(name,email);
+if(name.trim()==="" && email.trim()==="" && imageUrl.trim()==="") return;
+
+usersData.push({
+  name,email,imageUrl,
+});
+ui();
+form.reset();
+
+});
 
 
 
